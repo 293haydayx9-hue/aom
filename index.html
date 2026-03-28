@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>aom789 - Massage & Spa</title>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* แก้ไขโทนสีให้เป็นแบบอบอุ่น (น้ำตาล/ครีม/ทอง) */
+:root{
+--bg:#FDF8F5; /* สีพื้นหลังครีมอบอุ่น */
+--main:#C89F70; /* สีหลักเป็นสีทอง/น้ำตาลอ่อน */
+--dark:#6B4E31; /* สีตัวหนังสือสีน้ำตาลเข้ม */
+--white:#FFFFFF;
+--glow:rgba(200,159,112,0.4);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Mitr',sans-serif;}
+body{
+background:var(--bg);
+display:flex;
+justify-content:center;
+}
+.container{
+max-width:500px;
+width:100%;
+padding:20px 15px 40px;
+}
+.section{
+background:var(--white);
+border-radius:20px;
+padding:25px 20px;
+margin-bottom:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+border:2px solid var(--main);
+}
+h1,h2,h3{color:var(--dark);}
+.center{text-align:center;}
+.logo{
+width:150px;height:150px;
+border-radius:50%;
+overflow:hidden;
+margin:0 auto 20px;
+box-shadow:0 6px 20px var(--glow);
+}
+.logo img{width:100%;height:100%;object-fit:cover;}
+.badges{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin-bottom:20px;
+}
+.badge{
+background:#fff;
+padding:8px 16px;
+border-radius:25px;
+box-shadow:0 4px 10px var(--glow);
+font-size:13px;
+color:var(--dark);
+}
+.btn{
+display:block;
+text-align:center;
+padding:14px;
+border-radius:25px;
+text-decoration:none;
+margin-top:15px;
+font-weight:500;
+}
+.btn-outline{
+background:#fff;
+border:2px dashed var(--main);
+color:var(--dark);
+}
+.btn-main{
+background:var(--main);
+color:#fff;
+}
+.step{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:12px;
+}
+.step-num{
+background:var(--main);
+color:#fff;
+width:26px;height:26px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:13px;
+}
+.price-row{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+background:#fffcfd;
+padding:10px 15px;
+border-radius:15px;
+}
+.price-tag{
+background:var(--main);
+color:#fff;
+padding:3px 12px;
+border-radius:20px;
+font-size:14px;
+}
+.footer{
+text-align:center;
+margin-top:30px;
+}
+.socials{
+display:flex;
+gap:8px;
+justify-content:center;
+margin-top:15px;
+}
+.socials a{
+flex:1;
+max-width:100px;
+text-align:center;
+padding:8px;
+border-radius:25px;
+background:#fff;
+text-decoration:none;
+color:var(--dark);
+font-size:13px;
+border:1px solid #f5ede6;
+}
+.small{font-size:12px;opacity:.7;margin-top:10px;}
+
+/* เพิ่ม Animation สำหรับอิโมจิขยับได้ */
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+.moving-emoji {
+    display: inline-block;
+    animation: float 2s ease-in-out infinite;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="section center" style="border:none;box-shadow:none;background:transparent;">
+<div class="logo">
+<img src="logo-aom789.jpg" alt="aom789 logo" onerror="this.src='https://api.dicebear.com/7.x/initials/svg?seed=AOM&backgroundColor=C89F70'">
+</div>
+<h1>aom789</h1>
+<p style="color:var(--dark);opacity:.8;margin:10px 0 20px;">
+Welcome to aom789 Massage & Spa <span class="moving-emoji">🌿</span>
+</p>
+<div class="badges">
+<div class="badge">💆‍♀️ นวดแผนไทย</div>
+<div class="badge">🌸 นวดอโรม่า</div>
+<div class="badge">👣 นวดฝ่าเท้า</div>
+</div>
+<a href="#" class="btn btn-outline">
+เช็คคิวหมอนวด <span class="moving-emoji">✨</span>
+</a>
+</div>
+<div class="section">
+<h2>📝 ขั้นตอนการจองคิว</h2>
+<div class="step"><div class="step-num">1</div><div>เลือกแพ็กเกจการนวด</div></div>
+<div class="step"><div class="step-num">2</div><div>ระบุวันและเวลาที่สะดวก</div></div>
+<div class="step"><div class="step-num">3</div><div>แจ้งอาการปวดเมื่อย (ถ้ามี)</div></div>
+<div class="step"><div class="step-num">4</div><div>ชำระเงินมัดจำ / ยืนยันคิว</div></div>
+<div class="step"><div class="step-num">5</div><div>รับบริการที่ร้าน <span class="moving-emoji">💆‍♂️</span></div></div>
+<a href="#" class="btn btn-main">ดูแพ็กเกจทั้งหมด</a>
+</div>
+<div class="section">
+<h2>💰 อัตราค่าบริการ</h2>
+<div class="price-row"><span>นวดแผนไทย (60 นาที)</span><span class="price-tag">250฿</span></div>
+<div class="price-row"><span>นวดอโรม่า (90 นาที)</span><span class="price-tag">450฿</span></div>
+<div class="price-row"><span>นวดรีดเส้น แก้อาการ</span><span class="price-tag">350฿</span></div>
+<a href="#" class="btn btn-main">เช็คราคาเพิ่มเติม</a>
+</div>
+<div class="footer">
+<a href="#" class="btn btn-main">ติดต่อจองคิวคลิก <span class="moving-emoji">🎀</span></a>
+<div class="socials">
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">LINE</a>
+</div>
+<p class="small">
+© 2026 aom789 Massage & Spa
+</p>
+</div>
+</div>
+</body>
+</html>
